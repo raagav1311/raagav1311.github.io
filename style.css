@@ -53,21 +53,29 @@
 
 
 
-/* FIX: Header and navigation overlap while scrolling */
 
-body {
-    padding-top: 0;
-}
-
-body > header {
-    position: relative !important;
+    position: static !important;
     top: auto !important;
-    z-index: 1000;
+    transform: none !important;
+    z-index: auto !important;
 }
 
-/* Keep navigation in normal document flow */
+/* Branding section */
+body > header .top {
+    position: static !important;
+    top: auto !important;
+    transform: none !important;
+}
+
+/* Navigation bar */
 body > header nav {
-    position: relative !important;
+    position: static !important;
     top: auto !important;
-    z-index: 1000;
+    transform: none !important;
 }
+
+/* Prevent individual navigation elements from sticking */
+body > header .nav-inner {
+    position: static !important;
+}
+

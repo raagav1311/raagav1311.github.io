@@ -49,3 +49,25 @@
     @media(max-width:600px){
     nav .nav-inner{justify-content:flex-start;}
   }
+
+
+
+
+/* FIX: Header and navigation overlap while scrolling */
+
+body {
+    padding-top: 0;
+}
+
+body > header {
+    position: relative !important;
+    top: auto !important;
+    z-index: 1000;
+}
+
+/* Keep navigation in normal document flow */
+body > header nav {
+    position: relative !important;
+    top: auto !important;
+    z-index: 1000;
+}
